@@ -3,9 +3,9 @@
     "short_name": "仙逆",
     "start_url": "/xian-ni/",
     "display": "standalone",
-    "background_color": "#161823",
-    "theme_color": "#549688",
-    "description": "仙逆世界观与人物关系网络展示应用，包含完整修炼体系与47位核心人物。",
+    "background_color": "#0F0F1A",
+    "theme_color": "#6366F1",
+    "description": "仙逆世界观与人物关系网络展示应用",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
