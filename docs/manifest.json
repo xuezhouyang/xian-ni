@@ -1,0 +1,35 @@
+{
+    "name": "仙逆 - 顺为凡·逆则仙",
+    "short_name": "仙逆",
+    "start_url": "/xian-ni/",
+    "display": "standalone",
+    "background_color": "#161823",
+    "theme_color": "#549688",
+    "description": "仙逆世界观与人物关系网络展示应用，包含完整修炼体系与47位核心人物。",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
